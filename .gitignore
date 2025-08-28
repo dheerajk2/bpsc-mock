@@ -1,0 +1,30 @@
+# general
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+.env.*
+*.log
+
+# python
+__pycache__/
+*.pyc
+.python-version
+.mypy_cache/
+.venv/
+
+# poetry
+poetry.lock
+
+# frontend
+.next/
+.vercel/
+coverage/
+dist/
+
+# docker
+**/docker/*.pid
+
+# IDE
+.vscode/
+.idea/
