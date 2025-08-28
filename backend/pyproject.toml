@@ -16,6 +16,7 @@ alembic = "^1.13.2"
 psycopg = {version = "^3.2.1", extras = ["binary"]}
 passlib = {version = "^1.7.4", extras = ["bcrypt"]}
 PyJWT = "^2.9.0"
+email-validator = "^2.3.0"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^8.3.2"
